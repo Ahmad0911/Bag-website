@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { ShoppingBag, Phone, Mail, Instagram, MessageCircle, CheckCircle, Sparkles, Heart } from 'lucide-react';
+import { ShoppingBag, Phone, Instagram, MessageCircle, CheckCircle, Sparkles, Heart, Star, Award, Shield } from 'lucide-react';
 
 export default function JiddahLanding() {
   const [scrolled, setScrolled] = useState(false);
@@ -11,19 +11,25 @@ export default function JiddahLanding() {
   }, []);
 
   const collections = [
-    { name: 'Elegance Collection', price: '₦25,000', image: 'https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=600&h=600&fit=crop' },
-    { name: 'Classic Tote', price: '₦18,000', image: 'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600&h=600&fit=crop' },
-    { name: 'Evening Clutch', price: '₦15,000', image: 'https://images.unsplash.com/photo-1564422170194-896b89110ef8?w=600&h=600&fit=crop' },
-    { name: 'Weekend Shoulder', price: '₦22,000', image: 'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&h=600&fit=crop' },
-    { name: 'Crossbody Charm', price: '₦16,000', image: 'https://images.unsplash.com/photo-1591561954557-26941169b49e?w=600&h=600&fit=crop' },
+     { name: 'Weekend Shoulder', price: '₦15,000', image: '/BagSample4.PNG', description: 'Casual yet chic' },
+    { name: 'Elegance Collection', price: '₦10,000', image: '/BagSample1.PNG', description: 'Perfect for formal occasions' },
+    { name: 'Classic Tote', price: '₦18,000', image: '/BagSample2.PNG', description: 'Everyday sophistication' },
+    { name: 'Evening Clutch', price: '₦15,000', image: '/BagSample3.PNG', description: 'Night-out essential' },
+
   ];
 
   const gallery = [
-    'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500&h=500&fit=crop',
-    'https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=500&h=500&fit=crop',
-    'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=500&h=500&fit=crop',
-    'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500&h=500&fit=crop',
-    'https://images.unsplash.com/photo-1591561954557-26941169b49e?w=500&h=500&fit=crop',
+    '/BagSample4.PNG',
+    '/BagSample1.PNG',
+    '/BagSample2.PNG',
+    '/BagSample3.PNG',
+    
+  ];
+
+  const testimonials = [
+    { name: 'Amina K.', text: 'Absolutely love my bag! The quality is exceptional and it goes with everything.', rating: 5 },
+    { name: 'Blessing O.', text: 'Beautiful craftsmanship. I get compliments everywhere I go!', rating: 5 },
+    { name: 'Chioma N.', text: 'Worth every naira. These bags are made to last!', rating: 5 },
   ];
 
   return (
@@ -42,6 +48,7 @@ export default function JiddahLanding() {
               <a href="#about" className="text-gray-700 hover:text-rose-500 transition">About</a>
               <a href="#collections" className="text-gray-700 hover:text-rose-500 transition">Collections</a>
               <a href="#gallery" className="text-gray-700 hover:text-rose-500 transition">Gallery</a>
+              <a href="#testimonials" className="text-gray-700 hover:text-rose-500 transition">Reviews</a>
               <a href="#contact" className="text-gray-700 hover:text-rose-500 transition">Contact</a>
             </div>
             <div className="flex items-center space-x-4">
@@ -49,7 +56,7 @@ export default function JiddahLanding() {
                  className="text-gray-700 hover:text-rose-500 transition">
                 <Instagram size={24} />
               </a>
-              <a href={`https://wa.me/2348075837408`} target="_blank" rel="noopener noreferrer"
+              <a href="https://wa.me/2348075837408" target="_blank" rel="noopener noreferrer"
                  className="bg-gradient-to-r from-rose-500 to-purple-600 text-white px-6 py-2 rounded-full hover:shadow-lg transition transform hover:scale-105">
                 Order Now
               </a>
@@ -75,8 +82,18 @@ export default function JiddahLanding() {
               <p className="text-xl text-gray-600 leading-relaxed">
                 Handcrafted luxury bags that blend Nigerian artistry with timeless sophistication. Each piece tells a story of craftsmanship and beauty.
               </p>
+              <div className="flex items-center space-x-6 text-sm text-gray-700">
+                <div className="flex items-center space-x-2">
+                  <Shield className="text-rose-500" size={20} />
+                  <span>Quality Guaranteed</span>
+                </div>
+                <div className="flex items-center space-x-2">
+                  <Award className="text-rose-500" size={20} />
+                  <span>Handcrafted</span>
+                </div>
+              </div>
               <div className="flex flex-wrap gap-4 pt-4">
-                <a href={`https://wa.me/2348075837408`} target="_blank" rel="noopener noreferrer"
+                <a href="https://wa.me/2348075837408" target="_blank" rel="noopener noreferrer"
                    className="bg-gradient-to-r from-rose-500 to-purple-600 text-white px-8 py-4 rounded-full font-semibold hover:shadow-xl transition transform hover:scale-105 flex items-center space-x-2">
                   <MessageCircle size={20} />
                   <span>Order via WhatsApp</span>
@@ -90,7 +107,7 @@ export default function JiddahLanding() {
             <div className="relative">
               <div className="absolute inset-0 bg-gradient-to-br from-rose-400 to-purple-500 rounded-full blur-3xl opacity-20 animate-pulse"></div>
               <img 
-                src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&h=800&fit=crop"
+                src="/BagSample2.PNG"
                 alt="Featured Bag"
                 className="relative rounded-3xl shadow-2xl transform hover:scale-105 transition duration-500"
               />
@@ -149,7 +166,7 @@ export default function JiddahLanding() {
             <h2 className="text-4xl font-bold text-gray-900 mb-4">Featured Collections</h2>
             <p className="text-xl text-gray-600">Discover our handpicked selection of luxury bags</p>
           </div>
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {collections.map((item, idx) => (
               <div key={idx} className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2 group">
                 <div className="relative overflow-hidden">
@@ -161,7 +178,8 @@ export default function JiddahLanding() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition"></div>
                 </div>
                 <div className="p-6">
-                  <h3 className="text-xl font-bold text-gray-900 mb-2">{item.name}</h3>
+                  <h3 className="text-xl font-bold text-gray-900 mb-1">{item.name}</h3>
+                  <p className="text-sm text-gray-500 mb-3">{item.description}</p>
                   <p className="text-2xl font-bold bg-gradient-to-r from-rose-500 to-purple-600 bg-clip-text text-transparent mb-4">
                     {item.price}
                   </p>
@@ -183,7 +201,7 @@ export default function JiddahLanding() {
             <h2 className="text-4xl font-bold text-gray-900 mb-4">Gallery Showcase</h2>
             <p className="text-xl text-gray-600">Browse our stunning collection</p>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {gallery.map((img, idx) => (
               <div key={idx} className="relative overflow-hidden rounded-2xl group cursor-pointer">
                 <img 
@@ -198,24 +216,47 @@ export default function JiddahLanding() {
         </div>
       </section>
 
+      {/* Testimonials */}
+      <section id="testimonials" className="py-20 px-4 bg-gradient-to-br from-rose-50 to-purple-50">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">What Our Customers Say</h2>
+            <p className="text-xl text-gray-600">Don't just take our word for it</p>
+          </div>
+          <div className="grid md:grid-cols-3 gap-8">
+            {testimonials.map((review, idx) => (
+              <div key={idx} className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition">
+                <div className="flex items-center mb-4">
+                  {[...Array(review.rating)].map((_, i) => (
+                    <Star key={i} className="text-yellow-400 fill-current" size={20} />
+                  ))}
+                </div>
+                <p className="text-gray-600 mb-4 italic">"{review.text}"</p>
+                <p className="font-bold text-gray-900">- {review.name}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Why Choose Us */}
-      <section className="py-20 px-4 bg-gradient-to-br from-rose-50 to-purple-50">
+      <section className="py-20 px-4 bg-white">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-900 mb-4">Why Choose JIDDAH_NG?</h2>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-white p-8 rounded-2xl shadow-lg">
+            <div className="bg-gradient-to-br from-pink-50 to-rose-50 p-8 rounded-2xl shadow-lg hover:shadow-xl transition">
               <div className="text-5xl mb-4">✨</div>
               <h3 className="text-xl font-bold mb-3 text-gray-900">Handmade Excellence</h3>
               <p className="text-gray-600">Every bag is carefully crafted by hand, ensuring attention to detail and unique character.</p>
             </div>
-            <div className="bg-white p-8 rounded-2xl shadow-lg">
+            <div className="bg-gradient-to-br from-purple-50 to-pink-50 p-8 rounded-2xl shadow-lg hover:shadow-xl transition">
               <div className="text-5xl mb-4">🇳🇬</div>
               <h3 className="text-xl font-bold mb-3 text-gray-900">Proudly Nigerian</h3>
               <p className="text-gray-600">Supporting local artisans and showcasing the best of Nigerian craftsmanship to the world.</p>
             </div>
-            <div className="bg-white p-8 rounded-2xl shadow-lg">
+            <div className="bg-gradient-to-br from-rose-50 to-purple-50 p-8 rounded-2xl shadow-lg hover:shadow-xl transition">
               <div className="text-5xl mb-4">💪</div>
               <h3 className="text-xl font-bold mb-3 text-gray-900">Built to Last</h3>
               <p className="text-gray-600">Premium materials and expert construction mean your bag will be a companion for years.</p>
@@ -225,13 +266,13 @@ export default function JiddahLanding() {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-20 px-4 bg-white">
+      <section id="contact" className="py-20 px-4 bg-gradient-to-br from-pink-50 to-purple-50">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl font-bold text-gray-900 mb-8">Get in Touch</h2>
           <p className="text-xl text-gray-600 mb-12">Ready to own a piece of luxury? Reach out to us today!</p>
           
           <div className="grid md:grid-cols-3 gap-8 mb-12">
-            <a href={`https://wa.me/2348075837408`} target="_blank" rel="noopener noreferrer"
+            <a href="https://wa.me/2348075837408" target="_blank" rel="noopener noreferrer"
                className="bg-gradient-to-br from-green-400 to-green-600 text-white p-8 rounded-2xl hover:shadow-xl transition transform hover:scale-105">
               <MessageCircle className="mx-auto mb-4" size={40} />
               <div className="font-bold text-lg mb-2">WhatsApp</div>
@@ -253,7 +294,7 @@ export default function JiddahLanding() {
             </a>
           </div>
 
-          <div className="bg-gradient-to-r from-rose-500 to-purple-600 text-white p-12 rounded-3xl">
+          <div className="bg-gradient-to-r from-rose-500 to-purple-600 text-white p-12 rounded-3xl shadow-2xl">
             <h3 className="text-3xl font-bold mb-4">Ready to Shop?</h3>
             <p className="text-xl mb-6">Visit our Instagram or message us on WhatsApp to place your order</p>
             <div className="flex flex-wrap justify-center gap-4">
@@ -261,8 +302,8 @@ export default function JiddahLanding() {
                  className="bg-white text-gray-900 px-8 py-4 rounded-full font-semibold hover:shadow-xl transition transform hover:scale-105">
                 Shop on Instagram
               </a>
-              <a href={`https://wa.me/2348075837408`} target="_blank" rel="noopener noreferrer"
-                 className="bg-white/20 backdrop-blur-sm text-white px-8 py-4 rounded-full font-semibold hover:bg-white/30 transition transform hover:scale-105">
+              <a href="https://wa.me/2348075837408" target="_blank" rel="noopener noreferrer"
+                 className="bg-white/20 backdrop-blur-sm text-white px-8 py-4 rounded-full font-semibold hover:bg-white/30 transition transform hover:scale-105 border-2 border-white/50">
                 Order via WhatsApp
               </a>
             </div>
@@ -282,7 +323,7 @@ export default function JiddahLanding() {
             <a href="https://instagram.com/jiddah_ng" target="_blank" rel="noopener noreferrer" className="hover:text-rose-500 transition">
               <Instagram size={24} />
             </a>
-            <a href={`https://wa.me/2348075837408`} target="_blank" rel="noopener noreferrer" className="hover:text-rose-500 transition">
+            <a href="https://wa.me/2348075837408" target="_blank" rel="noopener noreferrer" className="hover:text-rose-500 transition">
               <MessageCircle size={24} />
             </a>
             <a href="tel:+2349168821988" className="hover:text-rose-500 transition">
@@ -294,7 +335,7 @@ export default function JiddahLanding() {
       </footer>
 
       {/* Floating WhatsApp Button */}
-      <a href={`https://wa.me/2348075837408`} target="_blank" rel="noopener noreferrer"
+      <a href="https://wa.me/2348075837408" target="_blank" rel="noopener noreferrer"
          className="fixed bottom-8 right-8 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:scale-110 transition z-50 animate-bounce">
         <MessageCircle size={28} />
       </a>
